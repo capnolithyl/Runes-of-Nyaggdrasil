@@ -68,8 +68,8 @@
     },
     {
       "id": "ward",
-      "name": "Runewarden",
-      "short": "Ward",
+      "name": "Shieldmaiden",
+      "short": "Shield",
       "symbol": "ᛉ",
       "color": "#91afcb",
       "role": "Protection / mobility trade-off",
@@ -15760,7 +15760,7 @@
       "note": "Selected full-health counterattack restriction + 5 RP Iðunn’s Blessing. Six original seeds and 12 fresh seeds, both roles against all four established kits; only LF5 primary games."
     },
     "wardWB4": {
-      "name": "Runewarden · Burden of Steel screen (WB4)",
+      "name": "Shieldmaiden · Burden of Steel screen (WB4)",
       "seeds": 6,
       "note": "Selected 4 RP Armor 1 spell with Burden of Steel, both roles against all five established kits. Only WB4 primary games; fresh-seed validation still pending."
     }
