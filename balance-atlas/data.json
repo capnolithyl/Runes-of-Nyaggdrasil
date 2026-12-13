@@ -67,6 +67,19 @@
       "status": "Selected"
     },
     {
+      "id": "ward",
+      "name": "Runewarden",
+      "short": "Ward",
+      "symbol": "ᛉ",
+      "color": "#91afcb",
+      "role": "Protection / mobility trade-off",
+      "passive": "Burden of Steel: friendly creatures with any armor lose 1 base movement, minimum 1, before external modifiers such as Frost Aura. Applies to native and spell armor; ends when armor is consumed.",
+      "spell": "Armor enchantment (unnamed)",
+      "effect": "Grant Armor 1 to one living friendly creature with zero total armor. Persistent until consumed, no stacking; Ragnarök bypasses armor.",
+      "rp": 4,
+      "status": "Selected"
+    },
+    {
       "id": "generic",
       "name": "No Shaman",
       "short": "Generic",
@@ -6341,6 +6354,1566 @@
       "ragnarok": false
     },
     {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 149,
+      "attacks": 43,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        13
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 83,
+      "attacks": 26,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 139,
+      "attacks": 42,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        31.2,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 21,
+      "turns": null,
+      "actions": 195,
+      "attacks": 68,
+      "casts": [
+        3,
+        6
+      ],
+      "rpSpent": [
+        18,
+        36
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 153,
+      "attacks": 41,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        12
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 106,
+      "attacks": 36,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 61,
+      "attacks": 18,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 115,
+      "attacks": 42,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        31.2
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 96,
+      "attacks": 30,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        18
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 114,
+      "attacks": 36,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 27,
+      "turns": null,
+      "actions": 276,
+      "attacks": 105,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        54.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        19
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 89,
+      "attacks": 26,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 112,
+      "attacks": 31,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        21.6,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 102,
+      "attacks": 31,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        11,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 19,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 82,
+      "attacks": 23,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 25,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 75,
+      "attacks": 20,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        21.6
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 135,
+      "attacks": 33,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        11,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 79,
+      "attacks": 19,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 82,
+      "attacks": 13,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 97,
+      "attacks": 29,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 19,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        6,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 28,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 18,
+      "turns": null,
+      "actions": 163,
+      "attacks": 48,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        20.8,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        18
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 153,
+      "attacks": 47,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 128,
+      "attacks": 38,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 85,
+      "attacks": 27,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        21.6
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 120,
+      "attacks": 37,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        11
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 32,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 136,
+      "attacks": 52,
+      "casts": [
+        6,
+        3
+      ],
+      "rpSpent": [
+        36,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 18,
+      "turns": null,
+      "actions": 168,
+      "attacks": 50,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 92,
+      "attacks": 25,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        21.6,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 19,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 119,
+      "attacks": 35,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 150,
+      "attacks": 54,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        36,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 69,
+      "attacks": 16,
+      "casts": [
+        0,
+        0
+      ],
+      "rpSpent": [
+        0,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 129,
+      "attacks": 46,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        31.2
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        8,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 107,
+      "attacks": 27,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 83,
+      "attacks": 21,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 44,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 92,
+      "attacks": 23,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 96,
+      "attacks": 31,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        21.6,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 101,
+      "attacks": 27,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        5,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 69,
+      "attacks": 12,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 21,
+      "turns": null,
+      "actions": 197,
+      "attacks": 74,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        36,
+        36
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 20,
+      "turns": null,
+      "actions": 186,
+      "attacks": 55,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        24,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 15,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        6
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 25,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 128,
+      "attacks": 40,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 164,
+      "attacks": 62,
+      "casts": [
+        6,
+        1
+      ],
+      "rpSpent": [
+        36,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 153,
+      "attacks": 48,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 113,
+      "attacks": 27,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        21.6,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 92,
+      "attacks": 27,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 111,
+      "attacks": 35,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 132,
+      "attacks": 39,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        4,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 125,
+      "attacks": 33,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 15,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        6
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 17,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 58,
+      "attacks": 13,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        1,
+        0
+      ]
+    },
+    {
       "mode": "Jotunncide",
       "seed": 735405142,
       "firstColor": 0,
@@ -12603,6 +14176,1566 @@
         0
       ],
       "ragnarok": false
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 72,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        10
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 65,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        14.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        12
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 138,
+      "actions": 138,
+      "attacks": 75,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        31.2,
+        64.8
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        21
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 112,
+      "actions": 112,
+      "attacks": 73,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        45,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        30
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 22,
+      "actions": 22,
+      "attacks": 20,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 72,
+      "actions": 72,
+      "attacks": 60,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        44.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        13,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 130,
+      "actions": 130,
+      "attacks": 71,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        20.8
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        18,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 84,
+      "actions": 84,
+      "attacks": 65,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        44.8,
+        31.2
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        14,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 138,
+      "actions": 138,
+      "attacks": 82,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        68
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        11,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 20949800,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 64,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        25,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 69,
+      "casts": [
+        2,
+        8
+      ],
+      "rpSpent": [
+        8.8,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        27
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 140,
+      "actions": 140,
+      "attacks": 75,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        11
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 80,
+      "actions": 80,
+      "attacks": 69,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        21.6,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        12
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 113,
+      "actions": 113,
+      "attacks": 81,
+      "casts": [
+        8,
+        10
+      ],
+      "rpSpent": [
+        68,
+        76
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        15
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 69,
+      "casts": [
+        6,
+        9
+      ],
+      "rpSpent": [
+        36,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        23
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 109,
+      "actions": 109,
+      "attacks": 73,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        13,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 72,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        15,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 70,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        31.2
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        29,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 109,
+      "actions": 109,
+      "attacks": 81,
+      "casts": [
+        10,
+        7
+      ],
+      "rpSpent": [
+        76,
+        56
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        19,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 397184509,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 86,
+      "actions": 86,
+      "attacks": 72,
+      "casts": [
+        9,
+        5
+      ],
+      "rpSpent": [
+        64.8,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        15,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 71,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        18
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 69,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        22
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 56,
+      "actions": 56,
+      "attacks": 45,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        21.6,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 77,
+      "casts": [
+        6,
+        9
+      ],
+      "rpSpent": [
+        45,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        13
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 76,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        44.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        23
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 70,
+      "casts": [
+        9,
+        3
+      ],
+      "rpSpent": [
+        64.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        12,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "far",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 124,
+      "actions": 124,
+      "attacks": 75,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        16,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 71,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        44.8,
+        31.2
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        9,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 74,
+      "casts": [
+        10,
+        6
+      ],
+      "rpSpent": [
+        76,
+        45
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        13,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 633858439,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 107,
+      "actions": 107,
+      "attacks": 75,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        17,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 64,
+      "casts": [
+        2,
+        8
+      ],
+      "rpSpent": [
+        8.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        17
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 78,
+      "actions": 78,
+      "attacks": 62,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        7
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 72,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        16
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 112,
+      "actions": 112,
+      "attacks": 68,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        45,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        11
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 121,
+      "actions": 121,
+      "attacks": 69,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        22
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 104,
+      "actions": 104,
+      "attacks": 63,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        44.8,
+        8.8
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        28,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 107,
+      "actions": 107,
+      "attacks": 71,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        25,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 86,
+      "actions": 86,
+      "attacks": 68,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        42
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        16,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 132,
+      "actions": 132,
+      "attacks": 78,
+      "casts": [
+        10,
+        8
+      ],
+      "rpSpent": [
+        76,
+        68
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        31,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 652962727,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 70,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        20,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 64,
+      "casts": [
+        3,
+        9
+      ],
+      "rpSpent": [
+        14.4,
+        64.8
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        13
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 73,
+      "actions": 73,
+      "attacks": 57,
+      "casts": [
+        1,
+        5
+      ],
+      "rpSpent": [
+        4,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 64,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        31.2,
+        44.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        13
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 136,
+      "actions": 136,
+      "attacks": 81,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        68,
+        54.4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        16
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 72,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        28,
+        64.8
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        0,
+        36
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 66,
+      "actions": 66,
+      "attacks": 52,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        28,
+        14.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        11,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 67,
+      "casts": [
+        10,
+        5
+      ],
+      "rpSpent": [
+        76,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        24,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 128,
+      "actions": 128,
+      "attacks": 70,
+      "casts": [
+        9,
+        5
+      ],
+      "rpSpent": [
+        64.8,
+        42
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        17,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 123,
+      "actions": 123,
+      "attacks": 85,
+      "casts": [
+        10,
+        7
+      ],
+      "rpSpent": [
+        76,
+        56
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        21,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1673505577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 68,
+      "casts": [
+        9,
+        5
+      ],
+      "rpSpent": [
+        64.8,
+        28
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        13,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 66,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        20.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        10
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 68,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        20.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        29
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 100,
+      "attacks": 73,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        54.4
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        17
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "ward",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 64,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        35,
+        44.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        8
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "ward",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 74,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        44.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        0,
+        32
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "blood",
+      "result": 0.5,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 60,
+      "casts": [
+        7,
+        1
+      ],
+      "rpSpent": [
+        44.8,
+        4
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        25,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "far",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 154,
+      "actions": 154,
+      "attacks": 76,
+      "casts": [
+        10,
+        5
+      ],
+      "rpSpent": [
+        76,
+        28
+      ],
+      "ragnarok": true,
+      "burdenActivations": [
+        26,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "fate",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 72,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        42
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        18,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "life",
+      "result": 0,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 92,
+      "actions": 92,
+      "attacks": 69,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        26
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        18,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1686866577,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "storm",
+      "result": 1,
+      "source": "wardWB4",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 67,
+      "casts": [
+        9,
+        7
+      ],
+      "rpSpent": [
+        64.8,
+        44.8
+      ],
+      "ragnarok": false,
+      "burdenActivations": [
+        13,
+        0
+      ]
     }
   ],
   "sources": {
@@ -12625,6 +15758,11 @@
       "name": "Lifekeeper · LF5 pilot and fresh validation",
       "seeds": 18,
       "note": "Selected full-health counterattack restriction + 5 RP Iðunn’s Blessing. Six original seeds and 12 fresh seeds, both roles against all four established kits; only LF5 primary games."
+    },
+    "wardWB4": {
+      "name": "Runewarden · Burden of Steel screen (WB4)",
+      "seeds": 6,
+      "note": "Selected 4 RP Armor 1 spell with Burden of Steel, both roles against all five established kits. Only WB4 primary games; fresh-seed validation still pending."
     }
   }
 }
