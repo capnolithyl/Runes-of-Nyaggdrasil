@@ -74,7 +74,7 @@
       "color": "#91afcb",
       "role": "Protection / mobility trade-off",
       "passive": "Burden of Steel: friendly creatures with any armor lose 1 base movement, minimum 1, before external modifiers such as Frost Aura. Applies to native and spell armor; ends when armor is consumed.",
-      "spell": "Armor enchantment (unnamed)",
+      "spell": "Shield Wall",
       "effect": "Grant Armor 1 to one living friendly creature with zero total armor. Persistent until consumed, no stacking; Ragnarök bypasses armor.",
       "rp": 4,
       "status": "Selected"
