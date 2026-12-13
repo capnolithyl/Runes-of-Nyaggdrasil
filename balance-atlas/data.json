@@ -80,6 +80,19 @@
       "status": "Selected"
     },
     {
+      "id": "trick",
+      "name": "Trickster",
+      "short": "Trick",
+      "symbol": "ᚲ",
+      "color": "#bc91cf",
+      "role": "Chaos / high-variance underdog",
+      "passive": "Loki’s Whim: one random creature per army gains one random non-native ability (Jump, Reach, Pack, Ambush, Whirlwind, Armor 1 or Armor 2). Conquest: shared round start until next round. Jötunncide: each player’s own turn start until next own turn. Armor rolls temporarily override current armor, never stack.",
+      "spell": "Wild Magic",
+      "effect": "Roll uniformly among the six other selected signature spells, then randomly select a living target on the appropriate side where required. Illegal outcomes fizzle, consuming full RP, Rune Fatigue and casting lock. No rerolls, refunds or borrowed passives.",
+      "rp": 4,
+      "status": "Selected"
+    },
+    {
       "id": "generic",
       "name": "No Shaman",
       "short": "Generic",
@@ -6352,6 +6365,5622 @@
         0
       ],
       "ragnarok": false
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 151,
+      "attacks": 42,
+      "casts": [
+        4,
+        6
+      ],
+      "rpSpent": [
+        20.8,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 98,
+      "attacks": 24,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 90,
+      "attacks": 23,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        13.2,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 18,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        11,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 59,
+      "attacks": 11,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 103,
+      "attacks": 36,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 125,
+      "attacks": 24,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 57,
+      "attacks": 9,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 58,
+      "attacks": 9,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 92,
+      "attacks": 17,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 87,
+      "attacks": 24,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 86,
+      "attacks": 18,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 107,
+      "attacks": 26,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 90,
+      "attacks": 21,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 13,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        6,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 18,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 55,
+      "attacks": 7,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 91,
+      "attacks": 27,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 137,
+      "attacks": 32,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 97,
+      "attacks": 27,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 53,
+      "attacks": 5,
+      "casts": [
+        0,
+        0
+      ],
+      "rpSpent": [
+        0,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 86,
+      "attacks": 18,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 54,
+      "attacks": 6,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 12,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 169,
+      "attacks": 57,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        20.8,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 136,
+      "attacks": 41,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 17,
+      "turns": null,
+      "actions": 145,
+      "attacks": 42,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        42,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 99,
+      "attacks": 25,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        11,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 120,
+      "attacks": 33,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 21,
+      "turns": null,
+      "actions": 209,
+      "attacks": 76,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 15,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 73,
+      "attacks": 19,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 97,
+      "attacks": 21,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        11
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 90,
+      "attacks": 19,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 17,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 125,
+      "attacks": 36,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 70,
+      "attacks": 16,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 136,
+      "attacks": 38,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 18,
+      "turns": null,
+      "actions": 153,
+      "attacks": 44,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        42,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 121,
+      "attacks": 34,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 100,
+      "attacks": 27,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 25,
+      "turns": null,
+      "actions": 236,
+      "attacks": 85,
+      "casts": [
+        9,
+        8
+      ],
+      "rpSpent": [
+        64.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 101,
+      "attacks": 29,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 100,
+      "attacks": 28,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 136,
+      "attacks": 46,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        28,
+        11
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 135,
+      "attacks": 40,
+      "casts": [
+        6,
+        2
+      ],
+      "rpSpent": [
+        36,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 93,
+      "attacks": 25,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 58,
+      "attacks": 11,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 131,
+      "attacks": 48,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        20.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 19,
+      "turns": null,
+      "actions": 151,
+      "attacks": 40,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 147,
+      "attacks": 51,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        42,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 92,
+      "attacks": 27,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 99,
+      "attacks": 23,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 19,
+      "turns": null,
+      "actions": 158,
+      "attacks": 46,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 82,
+      "attacks": 21,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 116,
+      "attacks": 31,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        31.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 111,
+      "attacks": 33,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        28,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 84,
+      "attacks": 22,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 90,
+      "attacks": 21,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 93,
+      "attacks": 30,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 21,
+      "turns": null,
+      "actions": 193,
+      "attacks": 64,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        28,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 120,
+      "attacks": 37,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 94,
+      "attacks": 23,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        13.2,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 18,
+      "turns": null,
+      "actions": 174,
+      "attacks": 52,
+      "casts": [
+        1,
+        6
+      ],
+      "rpSpent": [
+        5,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 97,
+      "attacks": 20,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 19,
+      "turns": null,
+      "actions": 163,
+      "attacks": 53,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 129,
+      "attacks": 33,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 17,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 117,
+      "attacks": 34,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 72,
+      "attacks": 18,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 70,
+      "attacks": 18,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 18,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 67,
+      "attacks": 7,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 14,
+      "casts": [
+        0,
+        2
+      ],
+      "rpSpent": [
+        0,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 56,
+      "attacks": 10,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 60,
+      "attacks": 11,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        5,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 54,
+      "attacks": 8,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 88,
+      "attacks": 26,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 59,
+      "attacks": 10,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 56,
+      "attacks": 7,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 15,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 56,
+      "attacks": 7,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 74,
+      "attacks": 15,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 94,
+      "attacks": 10,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 92,
+      "attacks": 26,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 21,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 120,
+      "attacks": 29,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        21.6,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 12,
+      "casts": [
+        1,
+        0
+      ],
+      "rpSpent": [
+        5,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 13,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 116,
+      "attacks": 39,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        28,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 73,
+      "attacks": 19,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 61,
+      "attacks": 12,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 14,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 69,
+      "attacks": 10,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 64,
+      "attacks": 14,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 79,
+      "attacks": 17,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 95,
+      "attacks": 32,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 102,
+      "attacks": 36,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        20.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 98,
+      "attacks": 28,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        21.6,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 125,
+      "attacks": 37,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        11,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 105,
+      "attacks": 37,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 78,
+      "attacks": 16,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 89,
+      "attacks": 26,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 78,
+      "attacks": 21,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 127,
+      "attacks": 33,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 31,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        28,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 17,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 85,
+      "attacks": 24,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 16,
+      "turns": null,
+      "actions": 147,
+      "attacks": 46,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 61,
+      "attacks": 9,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 15,
+      "turns": null,
+      "actions": 137,
+      "attacks": 33,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        31.2,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 127,
+      "attacks": 30,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 21,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 79,
+      "attacks": 18,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 18,
+      "turns": null,
+      "actions": 168,
+      "attacks": 53,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        28,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 61,
+      "attacks": 5,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 108,
+      "attacks": 20,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 114,
+      "attacks": 25,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 61,
+      "attacks": 10,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 65,
+      "attacks": 7,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 20,
+      "turns": null,
+      "actions": 164,
+      "attacks": 44,
+      "casts": [
+        5,
+        4
+      ],
+      "rpSpent": [
+        28,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 11,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 77,
+      "attacks": 20,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 68,
+      "attacks": 15,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 66,
+      "attacks": 11,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 10,
+      "turns": null,
+      "actions": 83,
+      "attacks": 25,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 72,
+      "attacks": 16,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 72,
+      "attacks": 18,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 60,
+      "attacks": 13,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 61,
+      "attacks": 10,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 112,
+      "attacks": 30,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        28,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 68,
+      "attacks": 15,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 130,
+      "attacks": 42,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 80,
+      "attacks": 22,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 7,
+      "turns": null,
+      "actions": 58,
+      "attacks": 13,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        6,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 99,
+      "attacks": 29,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        5,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 15,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 106,
+      "attacks": 33,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        28,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 96,
+      "attacks": 30,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 13,
+      "turns": null,
+      "actions": 109,
+      "attacks": 33,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 11,
+      "turns": null,
+      "actions": 92,
+      "attacks": 34,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        18
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 12,
+      "turns": null,
+      "actions": 102,
+      "attacks": 25,
+      "casts": [
+        4,
+        1
+      ],
+      "rpSpent": [
+        20.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 22,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": 14,
+      "turns": null,
+      "actions": 141,
+      "attacks": 45,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 114,
+      "attacks": 40,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 7,
+      "turns": null,
+      "actions": 56,
+      "attacks": 14,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 73,
+      "attacks": 21,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 7,
+      "turns": null,
+      "actions": 56,
+      "attacks": 14,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        5,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 83,
+      "attacks": 20,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 18,
+      "turns": null,
+      "actions": 172,
+      "attacks": 57,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 20,
+      "turns": null,
+      "actions": 177,
+      "attacks": 59,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 73,
+      "attacks": 22,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 13,
+      "turns": null,
+      "actions": 111,
+      "attacks": 35,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        11
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 13,
+      "turns": null,
+      "actions": 117,
+      "attacks": 35,
+      "casts": [
+        5,
+        1
+      ],
+      "rpSpent": [
+        28,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 15,
+      "turns": null,
+      "actions": 126,
+      "attacks": 34,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        28,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 803585390,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 15,
+      "turns": null,
+      "actions": 124,
+      "attacks": 40,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 76,
+      "attacks": 18,
+      "casts": [
+        1,
+        3
+      ],
+      "rpSpent": [
+        4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 103,
+      "attacks": 26,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 29,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        31.2,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 94,
+      "attacks": 26,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        11,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 106,
+      "attacks": 26,
+      "casts": [
+        2,
+        5
+      ],
+      "rpSpent": [
+        8.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 13,
+      "turns": null,
+      "actions": 118,
+      "attacks": 33,
+      "casts": [
+        4,
+        2
+      ],
+      "rpSpent": [
+        20.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 23,
+      "turns": null,
+      "actions": 210,
+      "attacks": 66,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 16,
+      "turns": null,
+      "actions": 153,
+      "attacks": 53,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        28,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 16,
+      "turns": null,
+      "actions": 151,
+      "attacks": 47,
+      "casts": [
+        4,
+        0
+      ],
+      "rpSpent": [
+        20.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 21,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 97,
+      "attacks": 23,
+      "casts": [
+        3,
+        3
+      ],
+      "rpSpent": [
+        14.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 980972904,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 99,
+      "attacks": 28,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 99,
+      "attacks": 27,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 83,
+      "attacks": 22,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        8.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 77,
+      "attacks": 20,
+      "casts": [
+        2,
+        3
+      ],
+      "rpSpent": [
+        13.2,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 98,
+      "attacks": 22,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 13,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 80,
+      "attacks": 20,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 17,
+      "turns": null,
+      "actions": 137,
+      "attacks": 28,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        28,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 69,
+      "attacks": 14,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 8,
+      "turns": null,
+      "actions": 69,
+      "attacks": 15,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 8,
+      "turns": null,
+      "actions": 62,
+      "attacks": 8,
+      "casts": [
+        0,
+        1
+      ],
+      "rpSpent": [
+        0,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 7,
+      "turns": null,
+      "actions": 55,
+      "attacks": 10,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1113897088,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 86,
+      "attacks": 14,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 70,
+      "attacks": 17,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 13,
+      "turns": null,
+      "actions": 114,
+      "attacks": 37,
+      "casts": [
+        3,
+        5
+      ],
+      "rpSpent": [
+        14.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 73,
+      "attacks": 18,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        13.2,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 17,
+      "turns": null,
+      "actions": 146,
+      "attacks": 41,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        5,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 16,
+      "turns": null,
+      "actions": 143,
+      "attacks": 44,
+      "casts": [
+        1,
+        6
+      ],
+      "rpSpent": [
+        4,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 80,
+      "attacks": 15,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 21,
+      "turns": null,
+      "actions": 185,
+      "attacks": 60,
+      "casts": [
+        7,
+        4
+      ],
+      "rpSpent": [
+        44.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 21,
+      "turns": null,
+      "actions": 187,
+      "attacks": 60,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        42
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 94,
+      "attacks": 28,
+      "casts": [
+        3,
+        1
+      ],
+      "rpSpent": [
+        14.4,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 8,
+      "turns": null,
+      "actions": 68,
+      "attacks": 19,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 8,
+      "turns": null,
+      "actions": 67,
+      "attacks": 13,
+      "casts": [
+        2,
+        0
+      ],
+      "rpSpent": [
+        8.8,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1167930850,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 17,
+      "turns": null,
+      "actions": 143,
+      "attacks": 37,
+      "casts": [
+        3,
+        4
+      ],
+      "rpSpent": [
+        14.4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 7,
+      "turns": null,
+      "actions": 57,
+      "attacks": 9,
+      "casts": [
+        1,
+        1
+      ],
+      "rpSpent": [
+        4,
+        4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 105,
+      "attacks": 36,
+      "casts": [
+        4,
+        4
+      ],
+      "rpSpent": [
+        20.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 15,
+      "turns": null,
+      "actions": 130,
+      "attacks": 33,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        31.2,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 14,
+      "turns": null,
+      "actions": 126,
+      "attacks": 36,
+      "casts": [
+        0,
+        4
+      ],
+      "rpSpent": [
+        0,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 98,
+      "attacks": 33,
+      "casts": [
+        1,
+        4
+      ],
+      "rpSpent": [
+        4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 21,
+      "turns": null,
+      "actions": 180,
+      "attacks": 61,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 86,
+      "attacks": 25,
+      "casts": [
+        3,
+        0
+      ],
+      "rpSpent": [
+        14.4,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 96,
+      "attacks": 30,
+      "casts": [
+        4,
+        3
+      ],
+      "rpSpent": [
+        20.8,
+        21.6
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 84,
+      "attacks": 26,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        11
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 80,
+      "attacks": 16,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 14,
+      "turns": null,
+      "actions": 121,
+      "attacks": 41,
+      "casts": [
+        5,
+        2
+      ],
+      "rpSpent": [
+        28,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 1880557782,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 16,
+      "turns": null,
+      "actions": 152,
+      "attacks": 58,
+      "casts": [
+        5,
+        5
+      ],
+      "rpSpent": [
+        28,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 19,
+      "turns": null,
+      "actions": 179,
+      "attacks": 67,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        44.8,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 14,
+      "turns": null,
+      "actions": 114,
+      "attacks": 36,
+      "casts": [
+        2,
+        4
+      ],
+      "rpSpent": [
+        8.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 15,
+      "turns": null,
+      "actions": 126,
+      "attacks": 36,
+      "casts": [
+        4,
+        5
+      ],
+      "rpSpent": [
+        31.2,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 85,
+      "attacks": 18,
+      "casts": [
+        0,
+        3
+      ],
+      "rpSpent": [
+        0,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 9,
+      "turns": null,
+      "actions": 75,
+      "attacks": 21,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 92,
+      "attacks": 31,
+      "casts": [
+        5,
+        3
+      ],
+      "rpSpent": [
+        28,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 95,
+      "attacks": 28,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 10,
+      "turns": null,
+      "actions": 90,
+      "attacks": 27,
+      "casts": [
+        3,
+        2
+      ],
+      "rpSpent": [
+        14.4,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 87,
+      "attacks": 18,
+      "casts": [
+        2,
+        1
+      ],
+      "rpSpent": [
+        8.8,
+        5
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 13,
+      "turns": null,
+      "actions": 117,
+      "attacks": 36,
+      "casts": [
+        5,
+        0
+      ],
+      "rpSpent": [
+        28,
+        0
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTW4Conquest",
+      "rounds": 11,
+      "turns": null,
+      "actions": 91,
+      "attacks": 21,
+      "casts": [
+        2,
+        2
+      ],
+      "rpSpent": [
+        8.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Conquest",
+      "seed": 2017897311,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTW4Conquest",
+      "rounds": 12,
+      "turns": null,
+      "actions": 101,
+      "attacks": 25,
+      "casts": [
+        1,
+        2
+      ],
+      "rpSpent": [
+        4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
     },
     {
       "mode": "Conquest",
@@ -14179,6 +19808,3750 @@
     },
     {
       "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 89,
+      "actions": 89,
+      "attacks": 68,
+      "casts": [
+        2,
+        8
+      ],
+      "rpSpent": [
+        8.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 70,
+      "actions": 70,
+      "attacks": 54,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 74,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        42,
+        64.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 117,
+      "actions": 117,
+      "attacks": 83,
+      "casts": [
+        7,
+        11
+      ],
+      "rpSpent": [
+        56,
+        88
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 50,
+      "actions": 50,
+      "attacks": 47,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        36,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 60,
+      "actions": 60,
+      "attacks": 56,
+      "casts": [
+        8,
+        2
+      ],
+      "rpSpent": [
+        54.4,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 75,
+      "actions": 75,
+      "attacks": 66,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 118,
+      "actions": 117,
+      "attacks": 74,
+      "casts": [
+        10,
+        5
+      ],
+      "rpSpent": [
+        76,
+        42
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 72,
+      "casts": [
+        10,
+        6
+      ],
+      "rpSpent": [
+        76,
+        45
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 58,
+      "actions": 58,
+      "attacks": 53,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        36,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 68,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 80572845,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 127,
+      "actions": 127,
+      "attacks": 78,
+      "casts": [
+        9,
+        9
+      ],
+      "rpSpent": [
+        64.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 83,
+      "actions": 83,
+      "attacks": 66,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        20.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 105,
+      "attacks": 74,
+      "casts": [
+        3,
+        10
+      ],
+      "rpSpent": [
+        14.4,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 99,
+      "actions": 98,
+      "attacks": 68,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        42,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 70,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        35,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 77,
+      "actions": 77,
+      "attacks": 65,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 72,
+      "actions": 72,
+      "attacks": 59,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 69,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        54.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 84,
+      "actions": 84,
+      "attacks": 64,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        31.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 65,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        26
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 56,
+      "actions": 56,
+      "attacks": 52,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 114,
+      "actions": 114,
+      "attacks": 74,
+      "casts": [
+        9,
+        9
+      ],
+      "rpSpent": [
+        64.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 870941793,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 68,
+      "casts": [
+        8,
+        9
+      ],
+      "rpSpent": [
+        54.4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 69,
+      "casts": [
+        3,
+        9
+      ],
+      "rpSpent": [
+        14.4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 77,
+      "actions": 77,
+      "attacks": 63,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 103,
+      "actions": 103,
+      "attacks": 63,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        31.2,
+        64.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 146,
+      "actions": 146,
+      "attacks": 81,
+      "casts": [
+        7,
+        11
+      ],
+      "rpSpent": [
+        56,
+        88
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 57,
+      "actions": 57,
+      "attacks": 55,
+      "casts": [
+        5,
+        7
+      ],
+      "rpSpent": [
+        28,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 68,
+      "actions": 68,
+      "attacks": 57,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        44.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 70,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        44.8,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 116,
+      "actions": 115,
+      "attacks": 72,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        31.2
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 102,
+      "actions": 102,
+      "attacks": 77,
+      "casts": [
+        9,
+        8
+      ],
+      "rpSpent": [
+        64.8,
+        68
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 74,
+      "actions": 74,
+      "attacks": 65,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 78,
+      "casts": [
+        9,
+        9
+      ],
+      "rpSpent": [
+        64.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 968504238,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 64,
+      "actions": 64,
+      "attacks": 54,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        36,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 58,
+      "actions": 58,
+      "attacks": 50,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        14.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 41,
+      "actions": 41,
+      "attacks": 39,
+      "casts": [
+        0,
+        5
+      ],
+      "rpSpent": [
+        0,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 67,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        42,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 75,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        68,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 73,
+      "actions": 73,
+      "attacks": 66,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 52,
+      "actions": 52,
+      "attacks": 44,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        36,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 73,
+      "actions": 73,
+      "attacks": 60,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 74,
+      "actions": 74,
+      "attacks": 62,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        31.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 116,
+      "actions": 116,
+      "attacks": 75,
+      "casts": [
+        10,
+        7
+      ],
+      "rpSpent": [
+        76,
+        56
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 58,
+      "actions": 58,
+      "attacks": 56,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 114,
+      "actions": 114,
+      "attacks": 71,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        54.4
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1015590157,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 117,
+      "actions": 117,
+      "attacks": 78,
+      "casts": [
+        8,
+        9
+      ],
+      "rpSpent": [
+        54.4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 74,
+      "casts": [
+        1,
+        9
+      ],
+      "rpSpent": [
+        4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 68,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        28,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 71,
+      "actions": 71,
+      "attacks": 61,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        31.2,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 75,
+      "actions": 75,
+      "attacks": 63,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        45,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 59,
+      "actions": 59,
+      "attacks": 58,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        28,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 85,
+      "actions": 85,
+      "attacks": 69,
+      "casts": [
+        10,
+        2
+      ],
+      "rpSpent": [
+        76,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 75,
+      "casts": [
+        10,
+        4
+      ],
+      "rpSpent": [
+        76,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 69,
+      "casts": [
+        10,
+        4
+      ],
+      "rpSpent": [
+        76,
+        31.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 75,
+      "casts": [
+        10,
+        7
+      ],
+      "rpSpent": [
+        76,
+        56
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 56,
+      "actions": 56,
+      "attacks": 54,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 66,
+      "casts": [
+        7,
+        8
+      ],
+      "rpSpent": [
+        44.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1125675009,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 96,
+      "actions": 96,
+      "attacks": 71,
+      "casts": [
+        9,
+        8
+      ],
+      "rpSpent": [
+        64.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 79,
+      "actions": 79,
+      "attacks": 62,
+      "casts": [
+        6,
+        7
+      ],
+      "rpSpent": [
+        36,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 115,
+      "actions": 115,
+      "attacks": 71,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        28,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 100,
+      "attacks": 72,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        42,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 74,
+      "casts": [
+        8,
+        9
+      ],
+      "rpSpent": [
+        68,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 53,
+      "actions": 53,
+      "attacks": 47,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        28,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 62,
+      "actions": 62,
+      "attacks": 55,
+      "casts": [
+        7,
+        5
+      ],
+      "rpSpent": [
+        44.8,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 86,
+      "actions": 86,
+      "attacks": 68,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 132,
+      "actions": 132,
+      "attacks": 72,
+      "casts": [
+        10,
+        6
+      ],
+      "rpSpent": [
+        76,
+        54
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 64,
+      "actions": 64,
+      "attacks": 55,
+      "casts": [
+        6,
+        4
+      ],
+      "rpSpent": [
+        36,
+        26
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 96,
+      "attacks": 68,
+      "casts": [
+        10,
+        8
+      ],
+      "rpSpent": [
+        76,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0.5,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 69,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        44.8,
+        64.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1273035415,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 82,
+      "actions": 82,
+      "attacks": 64,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 62,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        20.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 73,
+      "actions": 73,
+      "attacks": 60,
+      "casts": [
+        3,
+        7
+      ],
+      "rpSpent": [
+        14.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 99,
+      "actions": 98,
+      "attacks": 66,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 111,
+      "actions": 110,
+      "attacks": 76,
+      "casts": [
+        7,
+        10
+      ],
+      "rpSpent": [
+        56,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 65,
+      "actions": 65,
+      "attacks": 62,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 60,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 122,
+      "actions": 122,
+      "attacks": 77,
+      "casts": [
+        10,
+        4
+      ],
+      "rpSpent": [
+        76,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 99,
+      "attacks": 75,
+      "casts": [
+        9,
+        5
+      ],
+      "rpSpent": [
+        64.8,
+        42
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 100,
+      "actions": 100,
+      "attacks": 72,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        56
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 67,
+      "actions": 67,
+      "attacks": 61,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 70,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1280185361,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 129,
+      "actions": 129,
+      "attacks": 77,
+      "casts": [
+        10,
+        9
+      ],
+      "rpSpent": [
+        76,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 87,
+      "actions": 87,
+      "attacks": 75,
+      "casts": [
+        4,
+        10
+      ],
+      "rpSpent": [
+        20.8,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 99,
+      "actions": 99,
+      "attacks": 73,
+      "casts": [
+        6,
+        9
+      ],
+      "rpSpent": [
+        36,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 123,
+      "actions": 122,
+      "attacks": 78,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        42,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 107,
+      "actions": 107,
+      "attacks": 76,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        56,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 75,
+      "actions": 75,
+      "attacks": 70,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        44.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 60,
+      "casts": [
+        8,
+        3
+      ],
+      "rpSpent": [
+        54.4,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 99,
+      "actions": 99,
+      "attacks": 80,
+      "casts": [
+        10,
+        6
+      ],
+      "rpSpent": [
+        76,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 78,
+      "actions": 78,
+      "attacks": 65,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        31.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 85,
+      "casts": [
+        10,
+        8
+      ],
+      "rpSpent": [
+        76,
+        68
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        4,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 97,
+      "actions": 97,
+      "attacks": 67,
+      "casts": [
+        11,
+        7
+      ],
+      "rpSpent": [
+        88,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        7,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 71,
+      "casts": [
+        8,
+        9
+      ],
+      "rpSpent": [
+        54.4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        5,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1551144802,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 121,
+      "actions": 121,
+      "attacks": 78,
+      "casts": [
+        10,
+        8
+      ],
+      "rpSpent": [
+        76,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 68,
+      "actions": 68,
+      "attacks": 57,
+      "casts": [
+        1,
+        8
+      ],
+      "rpSpent": [
+        4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 67,
+      "casts": [
+        4,
+        10
+      ],
+      "rpSpent": [
+        20.8,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 74,
+      "actions": 74,
+      "attacks": 63,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        31.2,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 103,
+      "actions": 103,
+      "attacks": 81,
+      "casts": [
+        7,
+        11
+      ],
+      "rpSpent": [
+        56,
+        88
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        4
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 53,
+      "actions": 53,
+      "attacks": 51,
+      "casts": [
+        6,
+        6
+      ],
+      "rpSpent": [
+        36,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 68,
+      "actions": 68,
+      "attacks": 61,
+      "casts": [
+        7,
+        2
+      ],
+      "rpSpent": [
+        44.8,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 101,
+      "actions": 101,
+      "attacks": 75,
+      "casts": [
+        10,
+        5
+      ],
+      "rpSpent": [
+        76,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 124,
+      "actions": 123,
+      "attacks": 79,
+      "casts": [
+        9,
+        5
+      ],
+      "rpSpent": [
+        64.8,
+        42
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 70,
+      "actions": 70,
+      "attacks": 61,
+      "casts": [
+        7,
+        6
+      ],
+      "rpSpent": [
+        44.8,
+        45
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 64,
+      "casts": [
+        8,
+        4
+      ],
+      "rpSpent": [
+        54.4,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 108,
+      "actions": 108,
+      "attacks": 76,
+      "casts": [
+        8,
+        10
+      ],
+      "rpSpent": [
+        54.4,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1709503828,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 113,
+      "actions": 113,
+      "attacks": 72,
+      "casts": [
+        9,
+        9
+      ],
+      "rpSpent": [
+        64.8,
+        64.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        5
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 75,
+      "actions": 75,
+      "attacks": 61,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 78,
+      "actions": 78,
+      "attacks": 69,
+      "casts": [
+        5,
+        9
+      ],
+      "rpSpent": [
+        28,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 74,
+      "actions": 73,
+      "attacks": 66,
+      "casts": [
+        5,
+        8
+      ],
+      "rpSpent": [
+        42,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 95,
+      "actions": 95,
+      "attacks": 76,
+      "casts": [
+        7,
+        10
+      ],
+      "rpSpent": [
+        56,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 44,
+      "actions": 44,
+      "attacks": 42,
+      "casts": [
+        5,
+        6
+      ],
+      "rpSpent": [
+        28,
+        36
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 80,
+      "actions": 80,
+      "attacks": 64,
+      "casts": [
+        7,
+        3
+      ],
+      "rpSpent": [
+        44.8,
+        14.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 118,
+      "actions": 118,
+      "attacks": 72,
+      "casts": [
+        10,
+        7
+      ],
+      "rpSpent": [
+        76,
+        44.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        3,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 63,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        42
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 72,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        56
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 67,
+      "actions": 67,
+      "attacks": 62,
+      "casts": [
+        8,
+        7
+      ],
+      "rpSpent": [
+        54.4,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 90,
+      "actions": 90,
+      "attacks": 75,
+      "casts": [
+        8,
+        10
+      ],
+      "rpSpent": [
+        54.4,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1715558917,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 131,
+      "actions": 131,
+      "attacks": 75,
+      "casts": [
+        8,
+        8
+      ],
+      "rpSpent": [
+        54.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 73,
+      "actions": 73,
+      "attacks": 65,
+      "casts": [
+        4,
+        8
+      ],
+      "rpSpent": [
+        20.8,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 56,
+      "casts": [
+        4,
+        7
+      ],
+      "rpSpent": [
+        20.8,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 93,
+      "actions": 92,
+      "attacks": 67,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        54,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 109,
+      "actions": 109,
+      "attacks": 80,
+      "casts": [
+        7,
+        10
+      ],
+      "rpSpent": [
+        56,
+        76
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 69,
+      "actions": 69,
+      "attacks": 61,
+      "casts": [
+        6,
+        8
+      ],
+      "rpSpent": [
+        36,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 93,
+      "actions": 93,
+      "attacks": 69,
+      "casts": [
+        10,
+        2
+      ],
+      "rpSpent": [
+        76,
+        8.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "far",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 103,
+      "actions": 103,
+      "attacks": 77,
+      "casts": [
+        11,
+        4
+      ],
+      "rpSpent": [
+        88,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 79,
+      "actions": 79,
+      "attacks": 64,
+      "casts": [
+        8,
+        2
+      ],
+      "rpSpent": [
+        54.4,
+        13.2
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 74,
+      "actions": 74,
+      "attacks": 62,
+      "casts": [
+        7,
+        7
+      ],
+      "rpSpent": [
+        44.8,
+        56
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 81,
+      "actions": 81,
+      "attacks": 69,
+      "casts": [
+        9,
+        7
+      ],
+      "rpSpent": [
+        64.8,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 158,
+      "actions": 158,
+      "attacks": 81,
+      "casts": [
+        10,
+        9
+      ],
+      "rpSpent": [
+        76,
+        64.8
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1716551409,
+      "firstColor": 1,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 120,
+      "actions": 120,
+      "attacks": 76,
+      "casts": [
+        9,
+        8
+      ],
+      "rpSpent": [
+        64.8,
+        54.4
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "blood",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 61,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        14.4,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        2
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "far",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 111,
+      "actions": 111,
+      "attacks": 75,
+      "casts": [
+        4,
+        9
+      ],
+      "rpSpent": [
+        20.8,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "fate",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 77,
+      "actions": 77,
+      "attacks": 66,
+      "casts": [
+        3,
+        8
+      ],
+      "rpSpent": [
+        21.6,
+        54.4
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "life",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 91,
+      "actions": 91,
+      "attacks": 69,
+      "casts": [
+        7,
+        9
+      ],
+      "rpSpent": [
+        56,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "storm",
+      "p2": "trick",
+      "result": 1,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 55,
+      "actions": 55,
+      "attacks": 50,
+      "casts": [
+        6,
+        5
+      ],
+      "rpSpent": [
+        36,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        0,
+        1
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "blood",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 76,
+      "actions": 76,
+      "attacks": 61,
+      "casts": [
+        8,
+        5
+      ],
+      "rpSpent": [
+        54.4,
+        28
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "far",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 130,
+      "actions": 130,
+      "attacks": 75,
+      "casts": [
+        9,
+        4
+      ],
+      "rpSpent": [
+        64.8,
+        20.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "fate",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 108,
+      "actions": 107,
+      "attacks": 72,
+      "casts": [
+        8,
+        6
+      ],
+      "rpSpent": [
+        54.4,
+        54
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "life",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 106,
+      "actions": 106,
+      "attacks": 77,
+      "casts": [
+        10,
+        6
+      ],
+      "rpSpent": [
+        76,
+        45
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "storm",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 96,
+      "actions": 96,
+      "attacks": 71,
+      "casts": [
+        9,
+        7
+      ],
+      "rpSpent": [
+        64.8,
+        44.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        2,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "trick",
+      "p2": "ward",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 98,
+      "actions": 98,
+      "attacks": 70,
+      "casts": [
+        8,
+        9
+      ],
+      "rpSpent": [
+        54.4,
+        64.8
+      ],
+      "ragnarok": false,
+      "wildFizzles": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode": "Jotunncide",
+      "seed": 1963361976,
+      "firstColor": 0,
+      "p1": "ward",
+      "p2": "trick",
+      "result": 0,
+      "source": "trickTN4",
+      "rounds": null,
+      "turns": 146,
+      "actions": 146,
+      "attacks": 74,
+      "casts": [
+        9,
+        10
+      ],
+      "rpSpent": [
+        64.8,
+        76
+      ],
+      "ragnarok": true,
+      "wildFizzles": [
+        0,
+        3
+      ]
+    },
+    {
+      "mode": "Jotunncide",
       "seed": 20949800,
       "firstColor": 0,
       "p1": "blood",
@@ -15763,6 +25136,16 @@
       "name": "Shieldmaiden · Burden of Steel screen (WB4)",
       "seeds": 6,
       "note": "Selected 4 RP Armor 1 spell with Burden of Steel, both roles against all five established kits. Only WB4 primary games; fresh-seed validation still pending."
+    },
+    "trickTN4": {
+      "name": "Trickster · TN4 fresh validation",
+      "seeds": 12,
+      "note": "288 primary games, both modes and seats against six established kits. 4 RP Wild Magic with fizzles; own-turn-to-next-own-turn Loki’s Whim in Jötunncide. Bounded automatic casting policy."
+    },
+    "trickTW4Conquest": {
+      "name": "Trickster · compatible TW4 Conquest pilot",
+      "seeds": 6,
+      "note": "72 primary Conquest games, identical to selected TN4 Conquest rules. Earlier global-round Jötunncide results excluded."
     }
   }
 }
