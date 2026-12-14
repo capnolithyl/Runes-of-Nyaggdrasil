@@ -1,12 +1,12 @@
 # Runes of Nyaggdrasil (RoNya)
 **Norse-inspired tactical tabletop strategy with anime catgirl Shamans and summoned mythological creatures.**
 
-> **Game design document v0.5 · December 13, 2026.** Current design target, superseding conflicting v0.3/v0.4 rules and exploratory notes. Approved baseline is not a claim of implementation in Unity Spark or final competitive balance. Seven Shaman kits are provisionally selected; Wisp movement 2 is approved. Spark synchronization comes next.
+> **Game design document v0.5 · December 13, 2026; migration decisions confirmed December 14, 2026.** Current design target, superseding conflicting v0.3/v0.4 rules and exploratory notes. Approved baseline is not a claim of implementation in Unity Spark or final competitive balance. Seven Shaman kits are provisionally selected; Wisp movement 2 is approved. Spark synchronization comes next.
 
 ## Documentation
 - [Creature roster](docs/CREATURES.md): exact costs, original arrows, moves, archetypes and native abilities.
 - [Creature abilities](docs/CREATURE_ABILITIES.md): interactions and timing.
-- [Shamans and RP](docs/SHAMANS.md): seven kits, spells, locks and provisional caps.
+- [Shamans and RP](docs/SHAMANS.md): seven kits, spells, locks and confirmed baseline caps.
 - [Balancing](docs/BALANCING.md): frozen Python test ensemble, benchmarks and evidence limits.
 - [Design backlog](docs/DESIGN_BACKLOG.md): experimental and shelved concepts.
 - [Unity technical plan](docs/UNITY_TECH_STACK.md): historical engineering reference; this GDD overrides gameplay conflicts.
@@ -21,9 +21,9 @@ Norse-inspired mythic fantasy, not historical Viking realism. Carved wood/stone,
 ## 2. Conquest
 7×7 cardinal grid, 49 tiles. Each player owns four rotationally symmetric back-row tiles; 41 neutral, no initial creatures. Reference coordinates (0-indexed row, column): bottom row 6 columns 1–4, top row 0 columns 2–5. Choose first player at match start independently of board color; keep the same round opener throughout. No initiative compensation.
 
-Each global round refreshes both players to 10 AP, clears their pass/casting flags and readies living creatures, restores their movement allowances and resets Ambush availability. AP never carries over; territory does not generate AP. Each player's deployed army capacity is 10, summoning cost equals capacity cost. After one creature activation, recruitment or dismissal, priority passes to opponent unless opponent already passed. Passing is irrevocable for remainder of round; passed player cannot voluntarily act, but automatic defense/reactions still resolve. Remaining player may continue until passing. Round ends when both pass; no cumulative VP.
+Each global round refreshes both players to 10 AP, clears their pass/casting flags and readies living creatures, restores their movement allowances and resets Ambush availability. AP never carries over; territory does not generate AP. Each player's deployed army capacity is 10, summoning cost equals capacity cost. After one creature activation, recruitment or dismissal, priority passes to opponent unless opponent already passed. A player with genuinely no legal action left is automatically passed. Passing is irrevocable for remainder of round; passed player cannot voluntarily act, but automatic defense/reactions still resolve. Remaining player may continue until passing. Round ends when both pass; no cumulative VP.
 
-At each complete round end, check ownership: at least 25 tiles starts/increments that player's majority streak; below 25 resets it. Two consecutive qualifying complete rounds wins. No early victory for transient majority midround. Elimination checked after fully resolved committed actions: no living creatures AND no empty owned summoning tile. Losing all deployed units alone is not defeat, and owning no tiles while units survive is not defeat. Simultaneous elimination draws. No production round limit or sudden-death rule for Conquest adopted.
+At each complete round end, check ownership: at least 25 tiles starts/increments that player's majority streak; below 25 resets it. Two consecutive qualifying complete rounds wins. No early victory for transient majority midround. Elimination checked after fully resolved committed actions: no living creatures AND no empty owned summoning tile. Losing all deployed units alone is not defeat, and owning no tiles while units survive is not defeat. Simultaneous elimination draws. No production round limit, three-idle-round stalemate or start-of-round deadlock tie-break in Conquest. Developer-only safety limits report unresolved matches rather than award artificial wins.
 
 ### AP and actions
 | Action | AP |
@@ -65,10 +65,10 @@ One unabsorbed normal hit breaks one intact arrow; a charge of Armor absorbs the
 When multiple hits affect one target, allocate only intact remaining arrows and existing charges, never overkill or duplicate break rewards. Stable ordering for multiple reactions/targets; preserve accepted mechanics. See [abilities](docs/CREATURE_ABILITIES.md).
 
 ## 5. Shamans
-Choose one of seven selected kits, one passive and one Quick signature per kit. Start at zero RP; combat earns RP, Rune Fatigue increases spell price by 20% of base per prior cast; current locks and caps retained provisionally. All timing, target eligibility, passives, spell costs and Trickster mirror/armor/fizzle rules are specified in [SHAMANS.md]. No minor/major spells or automatic old kit migration. Gilded Jarl and Unbound shelved. No new kit or creature ability without approval.
+Choose one of seven selected kits, one passive and one Quick signature per kit. Start at zero RP; combat earns RP, Rune Fatigue increases spell price by 20% of base per prior cast; the current lock and fatigue-adjusted cap formula is confirmed for this baseline. All timing, target eligibility, passives, spell costs and Trickster mirror/armor/fizzle rules are specified in [SHAMANS.md]. No minor/major spells or automatic old kit migration. Gilded Jarl and Unbound shelved. No new kit or creature ability without approval.
 
 ## 6. Spark implementation target and validation
-Spark source audit required first; user confirms alternating turns already implemented, but current full state not independently inspected. Do not overwrite functioning systems based on stale v0.4 Trello cards. Compare as-built rules to v0.5, implement only differences and preserve versioned historical configurations for regression. Python simulator and its frozen test policies are independent, not Spark code.
+Spark source audit and stabilization are complete per the December 14 report (1,188 rules checks passed, zero failures; Beta A suite zero failures). The user approved full migration to v0.5 only. Build incrementally beside existing rules while testing; retire v0.3/v0.4/Beta A gameplay branches, obsolete AI, UI switches and legacy-only tests after replacement verification. Preserve historical documentation and benchmark results externally, not executable legacy modes in the final game. Adapt applicable regression coverage. Do not overwrite functioning systems unnecessarily. Python simulator and its frozen test policies are independent, not Spark code.
 
 Authoritative rules engine shared by human/AI, data-driven creatures/abilities, state independent of UI. Seeded gameplay RNG separate from preview/cosmetic/AI RNG. Log rules version, seed, commands, choices, outcomes; deterministic replay. Retain existing approved camera, models and UI controls. Human vs AI and hot-seat; future multiplayer/server-authoritative architecture remains deferred. Contextual legal actions, no stale projections, clear arrows/armor/status, movement/AP/capacity where applicable, majority streak or Jötunn objective, RP/fatigue/cast lock, reaction choices and status expiry. Show mode-specific controls only. Forecast cannot mutate committed state/RNG.
 
