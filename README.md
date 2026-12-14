@@ -1,413 +1,77 @@
-# Runes of Yggdrasil
+# Runes of Nyaggdrasil (RoNya)
+**Norse-inspired tactical tabletop strategy with anime catgirl Shamans and summoned mythological creatures.**
 
-**A Norse-inspired turn-based tactics game about summoning creatures, breaking runic arrows, and capturing territory.**
+> **Game design document v0.5 · December 13, 2026.** Current design target, superseding conflicting v0.3/v0.4 rules and exploratory notes. Approved baseline is not a claim of implementation in Unity Spark or final competitive balance. Seven Shaman kits are provisionally selected; Wisp movement 2 is approved. Spark synchronization comes next.
 
-> **Game design reference · v0.3 · December 8, 2026**  
-> This document describes the agreed gameplay and identifies provisional prototype rules and unresolved decisions. It is intended to be the gameplay source of truth for future development. Newer rules here override older brainstorming notes.
+## Documentation
+- [Creature roster](docs/CREATURES.md): exact costs, original arrows, moves, archetypes and native abilities.
+- [Creature abilities](docs/CREATURE_ABILITIES.md): interactions and timing.
+- [Shamans and RP](docs/SHAMANS.md): seven kits, spells, locks and provisional caps.
+- [Balancing](docs/BALANCING.md): frozen Python test ensemble, benchmarks and evidence limits.
+- [Design backlog](docs/DESIGN_BACKLOG.md): experimental and shelved concepts.
+- [Unity technical plan](docs/UNITY_TECH_STACK.md): historical engineering reference; this GDD overrides gameplay conflicts.
+- [Trello](https://trello.com/c/QVq96Htd) and [Balance Atlas](https://capnolithyl.github.io/Runes-of-Nyaggdrasil/).
+- Historical [v0.3](https://github.com/capnolithyl/Runes-of-Nyaggdrasil/blob/0df8a4ae437203158320ce63cfd19468b7e07cc6/README.md) and [v0.4](https://github.com/capnolithyl/Runes-of-Nyaggdrasil/blob/d5f589e6c646007a324774bc007c7f799dd914bb/README.md) remain available. They are not current rules.
 
-**Technical implementation:** [Unity 6 / URP development plan](docs/UNITY_TECH_STACK.md). This document is the source of truth for gameplay rules; the technical plan defines the traditional Unity engine, asset workflow, architecture, AI-assisted development, and mobile roadmap. The Unity Spark prototype follows the gameplay rules in this README and the platform-specific architecture in §18; older technical notes do not override these rules.
+## 1. Vision and principles
+Every arrow is simultaneously a health segment, movement direction, attack direction and territory-capture permission. The game emphasizes facing, positioning, visible degradation and tactical choices. Minimize player-facing numbers: no universal HP/attack/defense triangle, one shared summoning/capacity cost, no automatic arrow recovery. Preserve interesting asymmetric identities; perfect 50% individual matchups are not the goal. Limited seeded randomness for Berserkers and intentionally volatile Trickster; no hidden hit rolls. A rare expensive unit is fine if it has a meaningful situational role. Design influences: Tetra Master, PSO Episode III, Advance Wars by Web, Magic and D&D.
 
-## 1. The core concept
+Norse-inspired mythic fantasy, not historical Viking realism. Carved wood/stone, glowing runes, forests, frost, auroras and recognizable tabletop miniatures. Shamans are anime catgirls, off-board and untargetable. Prioritize readability, contextual controls and battlefield-first presentation.
 
-Two rival **Summoners** conjure mythological creatures onto a grid battlefield. Every creature has **directional arrows** that simultaneously determine its **movement**, **attack directions**, **territory-capture reach**, and **survival**. Combat first wears down **armor**; when armor reaches zero, one arrow breaks and armor resets. Losing an arrow permanently reduces a creature's capabilities until a spell or ability explicitly restores it. Losing the final arrow kills the creature.
+## 2. Conquest
+7×7 cardinal grid, 49 tiles. Each player owns four rotationally symmetric back-row tiles; 41 neutral, no initial creatures. Reference coordinates (0-indexed row, column): bottom row 6 columns 1–4, top row 0 columns 2–5. Choose first player at match start independently of board color; keep the same round opener throughout. No initiative compensation.
 
-Players spend a fixed **action-point (AP)** budget on summoning, movement, rotation, attacks, capture, and eventually spells. Each Summoner has limited total **creature capacity**, creating a choice between numerous smaller units and a few powerful ones. The primary win condition is **cumulative points from owned tiles**. Total elimination is an additional immediate defeat condition: a player has neither living creatures nor an empty owned tile on which to summon. Losing an army alone is not defeat.
+Each global round refreshes both players to 10 AP, clears their pass/casting flags and readies living creatures, restores their movement allowances and resets Ambush availability. AP never carries over; territory does not generate AP. Each player's deployed army capacity is 10, summoning cost equals capacity cost. After one creature activation, recruitment or dismissal, priority passes to opponent unless opponent already passed. Passing is irrevocable for remainder of round; passed player cannot voluntarily act, but automatic defense/reactions still resolve. Remaining player may continue until passing. Round ends when both pass; no cumulative VP.
 
-**Design priorities:** clear and predictable rules; meaningful movement and facing; damage visibly changing units; deliberate Attack/Capture/Wait decisions, creature activation and positional blockades; and no runaway economy from early territorial control. There are no hidden hit rolls or conventional attack/defense stat comparisons.
+At each complete round end, check ownership: at least 25 tiles starts/increments that player's majority streak; below 25 resets it. Two consecutive qualifying complete rounds wins. No early victory for transient majority midround. Elimination checked after fully resolved committed actions: no living creatures AND no empty owned summoning tile. Losing all deployed units alone is not defeat, and owning no tiles while units survive is not defeat. Simultaneous elimination draws. No production round limit or sudden-death rule for Conquest adopted.
 
-### Status of rules
+### AP and actions
+| Action | AP |
+|---|---:|
+| Summon | Creature's cost |
+| Move one step (including Jump or Hrím slide) | 1 |
+| Rotate 90° either direction | 1 |
+| Attack | 1 |
+| Capture | 1 per eligible tile changed |
+| Wait / dismiss / pass | 0 |
+| Signature spell | RP only |
 
-- **Agreed:** A rule we explicitly selected and want preserved.
-- **Prototype default:** An implementation-ready starting value or resolution not yet fully playtested.
-- **Open:** An important choice that has not been finalized.
-- **Deferred:** An idea intentionally excluded from the initial playable build.
+Summon only on an empty owned tile with sufficient AP and free capacity, including isolated forward territory; no proximity or connected-territory restriction. Face enemy starting side, intact original arrows, native armor, exhausted until next global round. Duplicates permitted; no copy caps/cooldowns. Dismiss owned ready nonstunned creature for zero AP as its own alternating action; releases capacity, no AP refund or ownership change. Cannot dismiss new/exhausted creatures. Death likewise frees capacity.
 
-## 2. Theme and creature identities
+Each ready creature activates once per round. One creature at a time may move and rotate before ending with Attack, Capture or Wait. No Canto in baseline. Exhaustion prevents further voluntary action, not legal counters or Ambush. Movement and rotation are provisional until committed; undo restores exact position, facing, AP and movement allowance, without rerolling RNG. No switching, recruiting, dismissing, passing or casting during pending activation. Resolved combat/reactions/capture cannot be undone; revalidate remaining path after reaction. On a zero-AP decision, pass remains legal; do not silently require spending all AP.
 
-The setting is Norse-inspired mythic fantasy. Summoners channel the runes of Yggdrasil to call forest spirits, spectral animals, draugr, trolls, giants, and legendary beasts. It is **not** a historical Viking simulation.
+Capture changes all eligible adjacent tiles indicated by intact arrows, excluding offboard, already-owned and enemy-occupied tiles (friendly-occupied eligible). Costs 1 AP per changed tile, atomic; insufficient AP or zero targets makes capture unavailable. Standing on a tile does not capture it; Reach does not extend capture. Ownership persists through movement, damage, death and dismissal.
 
-The aesthetic features carved wood and stone, glowing runes, ritual circles, forests, frost, auroras, and mystic light. Units should have instantly legible arrow positions, clear damage states, and recognizable silhouettes. A destroyed arrow should visibly shatter or go dark. Captured tiles should change color or acquire the controlling Summoner's rune effect. Decorative detail must never obscure the tactical board.
+## 3. Jötunncide
+10 columns × 8 rows. Each side begins with 20 creatures, facing enemy, full original arrows and native armor. Rotationally symmetric two-row formations:
+- Front row: ten Wisps.
+- Back row, left-to-right from each player's perspective: Cave Bear, Raven, Forest Sprite, Spirit Wolf, Draugr, Jötunn, Spirit Wolf, Forest Sprite, Raven, Cave Bear.
 
-Creature cost bands are **agreed conceptually**, while individual creature stats/abilities remain provisional or open:
+Players alternate single-creature activations (one own turn per activation); no AP economy, recruitment, dismissal, capacity enforcement, exhaustion or territory capture/scoring. Normal movement limits, arrow legality and rotation remain. A creature may move/rotate then attack or wait, and the same creature can activate again on a later own turn. A skipped turn advances play, not a permanent pass. One complete round = one turn per side. Win immediately after a complete resolution if enemy Jötunn dies; both Jötunns dying in same resolution draws. No requirement to eliminate the rest of the army.
 
-| Capacity | Creature examples | Intended tradeoff |
-| --- | --- | --- |
-| 1–3, small | Sprites, ravens, wisps, woodland creatures | Numerous, useful for territory coverage |
-| 4–7, medium | Spirit wolves, bears, boars, draugr, trolls | Flexible battlefield presence |
-| 8–10, large | Jötnar, dragons, legendary beasts | Powerful, but much less numerous |
+### Fimbulwinter and Ragnarök
+Count consecutive complete rounds without any combat exchange (including Ambush; armor absorption still combat). A combat round resets the inactivity count before trigger. After ten consecutive quiet complete rounds, Fimbulwinter triggers irreversible Ragnarök. Beginning at the following full round boundary, every living creature simultaneously loses one uniformly random intact original arrow; bypass all armor. Determine all losses before removal and victory check. Ragnarök continues even if combat resumes; no normal RP or Foreordained death rewards. Simultaneous Jötunn loss draws. Do not replace this with a repetition draw or simulator timeout rule.
 
-### Provisional prototype roster
+## 4. Shared directional rules and combat
+Four cardinal directions only. Arrows are body-relative; rotate intact directions with creature orientation. Missing arrows stay missing. Move only along intact usable arrows to empty neighboring tiles, within movement allowance. Rotation is 90° either way; 180° requires two rotations. Rotation does not spend movement. Jump and slide have explicit exceptions in ability/spell docs. No movement through occupants by default, diagonal arrows, passive tile capture or multi-tile units.
 
-These are editable test values proposed during the Spark design review, not final balanced cards. Cost means both capacity and summoning AP. F/R/B/L are body-relative forward/right/back/left directions in the creature's default orientation. Movement is the maximum number of tile steps per turn.
+Attack is deliberate, not automatic on contact. A legal target is enemy in range of an intact usable arrow, with clear ray (see Reach). If defender can legally attack back, snapshot its eligible counter before either side takes damage. One return per eligible target, no counter-counter; exhausted defenders may return, stunned cannot, and Pack Tactics/Sanctity of Life may suppress. Resolve all hits as a simultaneous exchange, including lethal outgoing and return hits. No advance or capture from combat. After resolution remove dead creatures, free capacity, award applicable RP and check victory; surviving Farseer defenders may rotate as specified. No premature victory during an exchange.
 
-| Creature | Cost | Combat style | Max armor | Default arrows | Movement |
-| --- | ---: | --- | ---: | --- | ---: |
-| Wisp | 1 | Tactician | 2 | F | 3 |
-| Raven | 2 | Berserker | 2 | F, L | 3 |
-| Forest Sprite | 3 | Controller | 3 | F, B | 2 |
-| Spirit Wolf | 4 | Berserker | 4 | F, L, R | 3 |
-| Draugr | 5 | Tactician | 5 | F, L, R | 2 |
-| Cave Bear | 6 | Controller | 5 | F, R, B, L | 2 |
-| Jötunn | 9 | Controller | 8 | F, R, B, L | 1 |
+One unabsorbed normal hit breaks one intact arrow; a charge of Armor absorbs the entire hit, never resets automatically. Losing final arrow kills creature. No numerical damage triangle. Archetype of source determines which target arrow(s) break:
+- Tactician: defender-relative clockwise F → R → B → L, skipping missing arrows (not absolute world N/E/S/W).
+- Berserker: seeded uniform random intact arrow, without replacement for multiple breaks.
+- Controller: source owner chooses intact arrow, even for an off-turn counter. Collect choices before simultaneous mutation; single possible arrow automatic.
 
-Placeholder Summoners: **Seer of Ash, Frost Jarl, Raven Völva**. All share the same creature pool and have no unique mechanical bonuses or spells in the initial prototype. Their names and visual identities are provisional.
+When multiple hits affect one target, allocate only intact remaining arrows and existing charges, never overkill or duplicate break rewards. Stable ordering for multiple reactions/targets; preserve accepted mechanics. See [abilities](docs/CREATURE_ABILITIES.md).
 
-## 3. Game modes and starting a match
+## 5. Shamans
+Choose one of seven selected kits, one passive and one Quick signature per kit. Start at zero RP; combat earns RP, Rune Fatigue increases spell price by 20% of base per prior cast; current locks and caps retained provisionally. All timing, target eligibility, passives, spell costs and Trickster mirror/armor/fizzle rules are specified in [SHAMANS.md]. No minor/major spells or automatic old kit migration. Gilded Jarl and Unbound shelved. No new kit or creature ability without approval.
 
-**First prototype:** single-player skirmish. The player selects a Summoner; the opponent is a **randomly selected Summoner controlled by AI**. Both use the same core rules. A local two-player hot-seat mode is required for development and rules testing before AI integration. Start with a simple selectable roster; unique Summoner bonuses, deckbuilding, card drawing, and elaborate factions are **not decided**.
+## 6. Spark implementation target and validation
+Spark source audit required first; user confirms alternating turns already implemented, but current full state not independently inspected. Do not overwrite functioning systems based on stale v0.4 Trello cards. Compare as-built rules to v0.5, implement only differences and preserve versioned historical configurations for regression. Python simulator and its frozen test policies are independent, not Spark code.
 
-**Long-term vision:** asynchronous browser multiplayer with optional live games, player profiles, replays, and rankings. The first skirmish does not require accounts or a server.
+Authoritative rules engine shared by human/AI, data-driven creatures/abilities, state independent of UI. Seeded gameplay RNG separate from preview/cosmetic/AI RNG. Log rules version, seed, commands, choices, outcomes; deterministic replay. Retain existing approved camera, models and UI controls. Human vs AI and hot-seat; future multiplayer/server-authoritative architecture remains deferred. Contextual legal actions, no stale projections, clear arrows/armor/status, movement/AP/capacity where applicable, majority streak or Jötunn objective, RP/fatigue/cast lock, reaction choices and status expiry. Show mode-specific controls only. Forecast cannot mutate committed state/RNG.
 
-A match begins on a grid battlefield with opposite starting sides. Most tiles are neutral, but **each player must begin with a small area of already-owned tiles** because creatures can only be summoned on owned tiles. **Prototype default:** each player owns the middle three tiles of their back row, mirrored on the opposite side (six owned tiles, 43 neutral). Both players start with zero creatures and zero victory points. The first player is selected randomly for each match, with no compensation for the second player initially; provide a development override for reproducible tests. Keep the starting layout and balance parameters configurable.
-
-**Prototype map:** 7×7 tiles; 6×6 or 8×8 may be tested later. One creature occupies at most one tile. Special terrain, diagonal tiles, and multi-tile giant units are **deferred**.
-
-Each tile has exactly one ownership state: **neutral, Player A, or Player B**. A tile's owner is independent of the creature currently standing there. Standing on a tile does **not** automatically capture it.
-
-**Summoners are off-board.** They may eventually be represented visually behind their respective sides, but are not creatures, do not occupy tiles or consume capacity, and cannot be moved, targeted or attacked as board units.
-
-**Perspective:** In single-player, the human's starting side is always at the bottom of the screen. In hot-seat, rotate the camera 180° when the active player changes so their starting side is at the bottom. Future multiplayer should offer the same relative perspective to both players. Camera changes never rotate the logical board or alter creature state.
-
-## 4. Capacity and action points
-
-### Creature capacity
-
-**Agreed:** Each Summoner has **10 total capacity** for active summoned creatures, not a fixed five-creature limit. Every unit consumes capacity according to its cost.
-
-Valid examples: five 2-cost sprites; a 7-cost creature plus a 3-cost creature; or one 10-cost giant.
-
-**Prototype default:** Occupied capacity is released when a creature dies and leaves the board. A player may summon again as long as sufficient capacity and AP are available. Multiple copies of the same creature are allowed, limited only by normal capacity, AP, and valid summoning tiles.
-
-### Action points (AP)
-
-**Agreed direction, prototype figures:** Players have a deterministic **10 AP per turn**. Territory does **not** increase AP income. AP costs:
-
-| Action | AP cost |
-| --- | ---: |
-| Summon creature | Equal to the creature's capacity cost |
-| Move one tile | 1 |
-| Rotate 90° | 1 |
-| Initiate attack | 1 |
-| Capture tiles | 1 |
-| Wait (commit activation) | 0 |
-| Dismiss eligible creature | 0 |
-| Cast spell / activate ability | Listed cost, not yet finalized |
-
-**Prototype default:** AP refreshes to 10 at the start of each player's turn, unused AP does not carry over, and a player may end their turn early. Multiple different creatures may act in one turn, but each activation must finish or be fully undone before starting another (§6).
-
-Capacity governs **how much army is deployed**; AP governs **what happens this turn**. Territory is for **scoring and summoning locations**, not extra AP.
-
-## 5. Arrows, movement, and rotation
-
-**Agreed:** An intact arrow provides movement, attacking, and capture reach in its direction, and is also one segment of a creature's life.
-
-**Initial prototype:** four cardinal directions (**North, East, South, West**). Earlier eight-direction patterns, diagonal arrows, and extra arrow slots are **deferred**.
-
-Creature arrow definitions are body-relative (F/R/B/L). In default orientation, F/R/B/L correspond to N/E/S/W from the owner's perspective. Use absolute logical board coordinates for rule evaluation and transform intact body-relative arrows by the creature's orientation. For example, a wolf with F/R/L arrows can move, attack, or capture forward, right or left relative to its current facing, but not backward. Losing its R arrow removes that body-relative direction even after rotating.
-
-- A creature **dies immediately when it loses its last arrow**.
-- Lost arrows **do not regenerate naturally**. Only specified spells or abilities may restore them.
-- Arrow destruction **does not remove ownership of tiles captured earlier**.
-- Intact arrows are **capture permissions**, not a passive aura that automatically flips or maintains tiles.
-
-### Movement
-
-**Agreed:** Units only move in directions of their current intact arrows. Each tile moved costs 1 AP.
-
-**Prototype default:** Each step goes to one empty orthogonally adjacent tile; a creature can move multiple steps if each step is legal and paid for, subject to its remaining movement allowance. Units cannot share a tile or pass through an occupied tile. Movement into neutral or enemy-owned **empty** tiles is allowed and **does not change tile ownership**. Each step uses one point of the creature's movement allowance in addition to 1 AP. Maximum movement is a configurable creature stat; remaining movement resets to its maximum at the start of the owner's turn and does not accumulate. Unspent AP cannot bypass the movement limit.
-
-### Rotation
-
-**Agreed:** Rotating a creature **90° clockwise or counter-clockwise costs 1 AP** and consumes no movement allowance. A 180° turn requires two separate 90° actions (2 AP). A creature can rotate even after using all its movement allowance, provided it is still eligible to act and has AP available. All remaining arrows change their facing together. Missing arrows stay missing. Thus a creature with only N can rotate clockwise to have only E.
-
-Movement and rotation can happen before a creature attacks or captures. They do not, by themselves, exhaust the creature.
-
-## 6. Creature activation, exhaustion and undo
-
-**Agreed, v0.2:** An Advance Wars / Fire Emblem-style activation model replaces the earlier ability to interleave different creatures' movement within a turn. The shared AP budget still applies.
-
-- Only one creature can be actively controlled at a time. Selecting or inspecting a creature alone does not commit anything.
-- During an activation, the creature may move and rotate in any order within its remaining movement allowance, intact arrow directions and the player's AP.
-- Movement and rotation are provisional until the player chooses **Attack, Capture or Wait**. Each of these three actions commits the activation and exhausts the creature. Wait costs 0 AP and can be used without moving or rotating.
-- While any provisional movement or rotation remains, the player cannot switch creatures, summon, dismiss, or end the turn.
-- Allow undo of the active creature's provisional moves and rotations in reverse order. Restore the exact previous position, orientation, spent AP and movement allowance. If all provisional actions are undone, the player may deselect and select another creature. Returning to the same location by spending additional movement is not the same as undoing.
-- Once committed, actions cannot be undone. Combat, capture, summoning, dismissal and random outcomes are not reversible; undo cannot reroll randomness.
-- End Turn is blocked until pending movement/rotation is committed or fully undone. A mere selection without pending changes does not block End Turn. Unused, unexhausted creatures need not explicitly Wait before ending a turn.
-- Exhausted creatures cannot take another normal voluntary action that turn, including movement, rotation, attack, capture, Wait or dismissal.
-- **Newly summoned creatures begin exhausted**. They cannot immediately move, attack, capture or be dismissed.
-- Exhaustion clears and remaining movement resets to its maximum at the **start of that creature owner's next turn**.
-- An exhausted creature can **still defend and counterattack normally** when attacked.
-- **Prototype default:** Automatic counterattacks do not consume AP or change a creature's voluntary exhaustion state.
-
-**Extensibility:** Exhaustion and remaining movement allowance are independently mutable creature state, not a permanent once-per-turn flag. A future spell or ability may clear exhaustion, restore movement, or both; a refreshed creature may activate again if otherwise legal and AP permits. Do not implement these effects yet. Summoner spells are separate actions; their detailed activation interaction is not finalized.
-
-Example: A wolf moves twice (2 AP, two movement steps), rotates (1 AP), and captures (1 AP). It is exhausted, even though its Summoner has 6 AP left. Before Capture, the player could undo those moves and rotations. After Capture, the player can only activate another eligible creature unless a future explicit effect refreshes the wolf.
-
-## 7. Summoning onto owned territory
-
-**Agreed, latest rule:** A creature may only be summoned onto an **empty tile currently owned by its Summoner**. The Summoner must have enough unused capacity and AP. Pay AP equal to the creature's capacity cost; the unit occupies the tile and starts exhausted. It spawns facing the opposing Summoner's starting side (not toward a nearby enemy), with its predefined body-relative arrow set intact. The player does not choose a different initial facing for free; subsequent rotation costs AP. Both players see a default F/R creature as forward/right from their own perspective.
-
-**Unrestricted forward summoning is intentional:** Any empty owned tile is valid, **even deep in enemy territory or beside an enemy creature**. There is no proximity restriction, no fixed home deployment zone once the game begins, and no requirement for a contiguous path of owned tiles.
-
-Example: A small sprite captures an isolated tile near the enemy side. On a later turn, the Summoner could summon an 8-cost giant there if the tile remains owned and empty, and 8 AP and 8 capacity are available.
-
-**Not a rule:** Requiring newly captured tiles to be adjacent to already-owned tiles was considered, but **do not add it yet**. Same for restrictions on summoning close to enemies. Test unrestricted play first.
-
-### Dismissal
-
-**Agreed, v0.2:** A player may dismiss an owned, non-exhausted creature during their own turn for **0 AP**. Dismissal removes the creature and immediately releases capacity without refunding spent AP or changing tile ownership. Newly summoned and already exhausted creatures cannot be dismissed. This prevents using a creature to attack or capture and then replacing it in the same turn. Summoning and dismissal are blocked whenever an activation has uncommitted moves or rotations. Dismissal is committed, not undoable; it must trigger the usual elimination check.
-
-## 8. Combat: when can creatures attack?
-
-**Agreed:** Combat is a deliberate action, **not** an automatic result of arrow contact. An attacking creature must be directly adjacent to an enemy and have an intact arrow pointing toward it. Initiating an attack costs 1 AP and exhausts the attacker.
-
-Three situations:
-
-1. **A points to B; B does not point back:** A can attack. B takes damage and cannot counterattack.
-2. **A and B point toward each other:** A can attack. If B survives and retains an arrow pointing back, it counterattacks.
-3. **A does not point to B; B points toward A:** A cannot initiate an attack. B may attack on its own turn.
-
-An exhausted defender may still counterattack. Attacks never automatically capture territory, make the attacker advance, or convert ownership of an enemy creature.
-
-**Prototype combat order:** (1) validate adjacent target, ownership, arrow, AP, and exhaustion; (2) spend 1 AP and exhaust attacker; (3) calculate and apply attack damage; (4) if defender survives and has a return arrow, resolve exactly one automatic counterattack; (5) finish the complete committed action and check elimination. If Controller selection is needed, pause resolution until the appropriate owner submits a legal choice. The active player cannot perform another action while combat is unresolved. No reactive spells or quick effects during an opponent's turn are planned for the prototype.
-
-## 9. Armor and arrow destruction
-
-**Agreed:** Armor is the game's single core numerical durability stat. Every creature has **maximum armor** and **current armor**. A hit reduces current armor but does **not** break an arrow unless armor is reduced to zero or less.
-
-When that threshold is crossed:
-
-1. Destroy **one intact arrow** on the defender, determined by the **attacking creature's combat style**.
-2. Reset defender armor to **full maximum**.
-3. Apply the new missing-arrow movement/attack/capture restrictions immediately.
-4. If no arrows remain, the creature dies and its capacity is freed.
-
-**Prototype default:** A single hit destroys **at most one arrow**. Excess damage is discarded rather than carrying over into the freshly reset armor. This detail is subject to playtesting.
-
-**Example:** A bear has max/current armor 5 and four arrows. Three neutral hits deal 2 damage each:
-
-| Hit | Result | Arrow lost? |
-| --- | --- | --- |
-| First (2) | Armor 5 → 3 | No |
-| Second (2) | Armor 3 → 1 | No |
-| Third (2) | Armor 1 → 0; reset to 5 | **Yes, one** |
-
-The bear remains alive but has fewer legal movement, attack, and capture directions. A spell may restore an arrow only if its effect explicitly says so.
-
-## 10. Combat styles: matchups and arrow selection
-
-**Agreed:** Each creature has exactly one of three combat styles:
-
-- **Berserker beats Controller.**
-- **Controller beats Tactician.**
-- **Tactician beats Berserker.**
-
-The attacker's matchup determines predictable **armor damage**:
-
-| Matchup | Damage |
-| --- | ---: |
-| Advantage | **4** |
-| Neutral (same style) | **2** |
-| Disadvantage | **1** |
-
-Advantage never guarantees an instant kill. A weaker style can still damage and defeat any opponent through sustained attacks and positioning.
-
-**The style of the attacking creature** (including when counterattacking) also determines which of the target's arrows breaks:
-
-| Style | Arrow-breaking rule |
-| --- | --- |
-| **Controller** | The attacker chooses **which remaining intact enemy arrow** to break. |
-| **Berserker** | One remaining intact enemy arrow is selected **randomly**. |
-| **Tactician** | Break the first available arrow in **North → East → South → West** order, skipping absent arrows. |
-
-**Prototype default:** Tactician order refers to the target's **current world-facing** directions after rotation. Controller selection belongs to the owner of the attacking or counterattacking Controller, regardless of whose turn it is. If there is only one eligible arrow, resolve automatically without a prompt. Human choices during an AI turn pause combat; AI-controlled Controllers make their own choices. Berserker's arrow selection is the **only planned randomness in baseline combat**. No hidden hit chances, unshown damage variance, or extra attack/defense stats.
-
-**Berserker presentation:** Before committing an attack, show which arrows could break. When a random arrow break occurs, determine the outcome in the rules engine using seeded gameplay randomness. Eligible arrows blink in a random-looking succession for approximately one second, then the selected arrow shatters/disappears. The animation only reveals the predetermined result and must not advance gameplay RNG. If only one arrow is eligible, skip the roll animation. Simple blinking/disappearance is enough for the prototype.
-
-## 11. Capturing territory: an active action
-
-**Agreed, latest revision; this supersedes earlier passive influence drafts.**
-
-A non-exhausted creature may finish its activation by spending **1 AP** to perform **Capture**. It then attempts to claim **every adjacent tile toward which it has an intact arrow, simultaneously**. Each eligible tile becomes owned by its Summoner, whether previously neutral or enemy-owned. The creature is then **exhausted**.
-
-**A tile occupied by an enemy creature cannot be captured.** The enemy must move away or be defeated before the tile can be captured in a **later Capture action**. Enemy occupation blocks **that tile only**, not all other directions of the capturing creature.
-
-- A single Capture action can claim **multiple tiles** for the same 1 AP cost.
-- Arrows pointing off the map produce no capture target.
-- Enemy-occupied tiles are skipped; other legal targets are captured normally.
-- Only **enemy** creatures block capture. **Prototype default:** Friendly-occupied tiles can be captured.
-- Capturing an already-owned tile has no additional effect.
-- A creature does **not** automatically claim the tile under its own feet: Capture reaches **adjacent arrow-pointed tiles**.
-- A creature need not start on friendly territory and **does not need to capture adjacent to previously owned land**.
-- **Prototype default:** If no eligible tile would change ownership, disable Capture rather than spending AP uselessly.
-
-**Example:** A wolf has N/E/S/W arrows and chooses Capture. The North tile is neutral, East is empty enemy territory, South has an enemy bear, and West contains a friendly creature on neutral ground. One 1-AP Capture claims **North, East, and West**, but not South. The wolf is then exhausted. Even if the bear is killed later, South does not flip until another Capture action reaches it.
-
-### Ownership is persistent
-
-**Agreed:** Once a tile is captured, it stays owned until an opponent actively recaptures it. A creature moving, rotating, dying, or losing an arrow **does not** retroactively unclaim previous captures. Merely occupying an opponent-owned tile does not change its owner. **There is no passive per-frame influence recomputation, ongoing aura contest, or automatic territory flip.**
-
-An owned tile can immediately become a legal summoning location if empty and the Summoner can pay its costs. Unrestricted, disconnected forward summoning is currently allowed.
-
-## 12. Spells and abilities
-
-Spells are part of the intended game and consume AP, but exact cards and costs are **not finalized**. Possible effects include:
-
-- Restore a destroyed arrow to a living unit.
-- Shield a specific arrow from destruction.
-- Deal armor damage.
-- Rotate or reposition allies or enemies.
-- Push, pull, or temporarily disable a directional ability.
-- Disrupt territory or unit capture abilities.
-- Clear a creature's exhaustion and/or restore its remaining movement allowance, enabling additional activation when otherwise legal.
-
-Abilities should modify existing mechanics rather than add a large parallel system of stats. There is **no automatic healing**. A small fixed spell set can be added after the basic combat/capture loop works. Reactive/quick effects and emergency spells to prevent elimination are not part of the baseline design.
-
-## 13. Scoring and victory
-
-**Agreed:** Players earn cumulative victory points from currently owned tiles. Territory never generates extra AP. The primary objective is cumulative scoring, not instantly owning 51% of the map or merely destroying the opponent's deployed army.
-
-**Agreed, v0.3 — individual turn scoring with round-end victory:** At the end of each player's turn, award only that player 1 victory point per tile they currently own. Neutral tiles score zero. Ownership, not occupation, determines points. Points already awarded are cumulative and are not removed when a tile is subsequently captured. The default victory threshold is **100 cumulative points**, configurable in match creation. This replaces v0.2 simultaneous round-end scoring as the default rule, not as a player-facing option.
-
-Example: Blue owns 17 tiles when ending its turn and receives 17 points immediately. Red then plays and owns 12 tiles when ending its turn, receiving 12 points. If Red recaptures a tile Blue scored earlier in the round, both may earn a point from that tile in their respective scoring steps. Both still receive the same fixed AP next turn.
-
-**Agreed resolution:** Score-based victory is evaluated only after the second player has ended their turn and received their points for that round. Reaching the threshold on the first player's turn does not end the match; the second player still receives their full turn and scoring opportunity, unless total elimination ends the match earlier. At round completion, if either score reaches or exceeds the configured threshold, the higher cumulative score wins; identical scores at or above the threshold result in a draw. Scores are not capped at the threshold. If neither qualifies and the round limit has not been reached, continue. For example, if Blue reaches 107 on its turn and Red reaches 104 on its turn, Blue wins at round end; if Red reaches 110, Red wins. No overtime or additional round-end scoring is needed.
-
-### Total elimination
-
-A player loses immediately if **both** conditions hold:
-
-1. They have no living creatures on the board.
-2. They have no empty tile that they own on which they could summon.
-
-A player with no creatures can continue if they have an empty owned tile, even if they have insufficient AP at that moment. A player with creatures can continue even if they own no territory. A player with no creatures whose remaining owned tiles are all occupied by enemies loses: ownership and occupation are distinct, and blockading can therefore cause elimination without capture.
-
-Check elimination at the end of each fully resolved committed action, including all resulting counterattacks and required choices, even during the opponent's turn. Do not check during provisional movement, rotation, intermediate combat states or animations. Elimination takes precedence over subsequent turn-end scoring and round-end victory evaluation. There are no emergency reactions or reactive spells to prevent it. Simultaneous elimination of both players, if reachable, remains an open edge case; do not silently decide a winner.
-
-### Match length and first-player balance
-
-Match creation should support an optional round limit, with no round limit by default. When a configured limit is reached, finish the full round with both individual turn-end scoring steps completed, then end the match with the higher cumulative score winning or equal scores drawing. Do not award extra points at the round boundary. No separate stalemate detector for the prototype.
-
-Randomize the first player each match without compensation. Individual turn-end scoring removes the specific v0.2 advantage of the second player being able to recapture a contested tile before either player scores. Deferring victory evaluation to round end preserves equal completed turn counts for score-based wins. Other turn-order advantages may remain; measure first-player and second-player win rates separately before considering compensation.
-
-## 14. A sample turn
-
-1. **Start:** Blue has 10 AP. Its creatures recover from exhaustion; it has some remaining capacity.
-2. **Move:** Blue moves its wolf to a legal empty adjacent tile for 1 AP.
-3. **Rotate:** Blue rotates the wolf clockwise to face more useful tiles for 1 AP.
-4. **Capture:** Blue spends 1 AP to capture all eligible adjacent tiles indicated by the wolf's surviving arrows. An enemy-occupied tile remains protected. The wolf is **exhausted**.
-5. **Summon:** One newly captured empty tile is now friendly territory. If Blue has enough unused capacity, it may spend 4 AP to summon a 4-cost creature directly there. That creature enters **exhausted**.
-6. **Other units act:** Blue can spend remaining AP activating **different non-exhausted creatures**, each ending in Attack, Capture or Wait.
-7. **End / score:** Blue ends its turn and immediately gains 1 point per owned tile. Red starts its turn with the same 10 AP budget and plays by the same rules, even if Blue has already reached the score target.
-8. **Round completion:** Red ends its turn and gains 1 point per tile it owns at that moment. Evaluate the score target and optional round limit under §13 without awarding additional points; otherwise begin another round. Total elimination can end the match earlier.
-
-The central choice each turn: **expand your army, reposition it, damage the enemy, or commit creatures to capturing territory**.
-
-## 15. AI and UX requirements for skirmish
-
-The AI must use the same commands, legality checks, AP, capacity, summoning restrictions, arrow patterns, activation, exhaustion, movement allowance, dismissal, combat, and capture rules as the human. Start with one heuristic difficulty level using legal-action generation and weighted evaluation; value tile gains, good forward summons, favorable attacks, avoiding counterattacks, preserving critical arrows, blockading and threatening the opponent's scoring. Keep evaluation weights and planning depth configurable for future difficulty levels. Difficulty should come from decision quality, not extra resources or altered combat rules.
-
-**Scoring integration (v0.3):** AI evaluation must value territory captured on its own turn for immediate turn-end points; an opponent's potential retake affects future ownership and the opponent's score, not points already earned. Evaluate score races through the round-end victory check, including the remaining turn when the first player crosses the threshold. Update scoring events, HUD, action log and automated tests. Re-establish AI benchmarks under v0.3 with matched seeds/configurations and record the first-player/second-player results separately. Preserve v0.2 benchmarks as historical data; do not treat cross-ruleset scores or win rates as direct measures of AI improvement.
-
-The UI should always show current player, turn/round, AP, used/total capacity, scores, tile owners, creature arrows (including missing ones), current/max armor, combat style, remaining/max movement and exhaustion. Selecting a creature should highlight legal movement, attack targets, and all eligible Capture tiles. Previews should show expected **1/2/4 armor damage**, possible arrow breaks, and whether a defender can counterattack. Controller choices must be made by their owner, and Berserker randomness should be explicit (§10).
-
-**Contextual controls:** Selecting an empty friendly-owned tile shows summoning options. Selecting a friendly unexhausted creature shows only relevant legal creature actions (movement, rotation, Attack, Capture, Wait, dismissal where eligible, and undo where applicable). Exhausted creatures remain inspectable, with no normal voluntary gameplay actions. During provisional activation, do not show unrelated summoning/dismissal actions; End Turn remains disabled until commitment or full undo. Selecting a creature must not expose an unrelated summoning button. The rules engine independently enforces these restrictions, even if the UI never presents the illegal action.
-
-Mobile-first controls should support touch without hover or tiny hotspots. Use temporary hot-seat controls and a mirrored player-relative camera for the initial rules tests. During a Controller counterattack in hot-seat, make the required decision owner clear even when it is not their turn.
-
-## 16. Deliberate non-rules and open decisions
-
-| Topic | Status | Guidance |
-| --- | --- | --- |
-| Passive influence automatically capturing tiles | **Replaced** | Only the **Capture action** changes ownership. |
-| Only capturing beside already-owned land | **Deferred** | Do **not** implement yet. |
-| Restrictions on forward summoning near enemies | **Deferred** | Do **not** implement yet. |
-| Taking control of enemy creatures after combat | **Rejected for baseline** | Kill removes units; ownership capture concerns **tiles**. |
-| Chain combos | **Open/deferred** | Desired as an idea, but no finalized trigger or effect. Do not improvise automatic chain flips. |
-| Diagonal arrows / eight-direction boards | **Deferred** | Begin with cardinal directions. |
-| Excess damage beyond an armor break | **Prototype default** | Max one arrow per hit; discard overflow. |
-| Counterattack timing | **Prototype default** | Defender only counters after surviving attack and still pointing back. |
-| Unit cards, hands, deck draw, roster replenishment | **Open** | Start with a selectable pool. |
-| Unique Summoner passives and faction rules | **Open** | Do not assume mechanical differences yet. |
-| Map size, starting territories, first-player balance | **Prototype default** | 7×7; three middle back-row tiles per player; no initial creatures; random first player without compensation. Balance remains subject to testing. |
-| Exact unit list, armor/capacity/arrows, movement range | **Prototype default/open** | Seven provisional test creatures in §2; final stats and unique abilities remain open. |
-| Spells, shields, buffs, targeting, ability AP costs | **Open** | Build only explicitly specified effects. |
-| Match length, score ties, stalemates | **Agreed/prototype default** | Individual turn-end scoring; round-end victory check; configurable threshold (100 default), optional round limit, highest score wins and exact ties draw; no separate stalemate detector. |
-| Total elimination | **Agreed** | No living creatures and no empty owned summoning tile after a complete committed action. Simultaneous elimination of both players remains open. |
-| Interleaving unit movement | **Replaced** | One activation at a time; Attack/Capture/Wait commits and exhausts. |
-| Reactive spells / quick effects | **Deferred / not baseline** | No interruptions or rescue effects; future refresh spells may modify exhaustion and movement. |
-| Multiple AI difficulty levels | **Deferred** | One non-cheating configurable heuristic opponent initially. |
-| Tactician directional priority and perspective | **Prototype default / test** | Retain current world-facing N/E/S/W priority from §10; assess whether side-dependent results warrant a later design change. |
-| Multi-tile giants, terrain, special tiles | **Deferred** | Keep the initial board simple. |
-
-### Questions for playtesting
-
-- Can swarms overwhelm large creatures by covering too much ground? Is a giant worth 8–10 capacity?
-- Is 1 AP to capture *all* eligible arrow-facing tiles too efficient?
-- Is unrestricted deep-territory summoning tactical or oppressive?
-- Does activation and exhaustion make the Attack/Capture/Wait choice genuinely interesting? Do movement limits distinguish creature roles?
-- Is zero-AP dismissal balanced, given that exhausted creatures cannot be dismissed?
-- Are first-player and second-player outcomes balanced under individual turn-end scoring with round-end victory checks? Is blockading a fair alternative to capturing territory?
-- Does armor-reset arrow destruction create enough attrition without dragging matches out?
-- Is the target score and board size appropriate for short skirmishes?
-- What specific, constrained combo mechanic would be fun without an unfair cascade?
-
-## 17. Prototype acceptance checklist
-
-- [ ] Start a 7×7 match with three mirrored middle back-row owned tiles per side, no creatures, zero scores and random first player (test override available).
-- [ ] Select a cosmetic Summoner, use a random AI-controlled opponent when AI exists, and support hot-seat testing.
-- [ ] Summon only on an empty owned tile with sufficient AP and free capacity, including isolated owned tiles beside enemies; allow duplicates.
-- [ ] New summons face the enemy starting side with the correct default body-relative arrows and begin exhausted.
-- [ ] Human camera shows own side at bottom; hot-seat flips view without changing game state.
-- [ ] Move only to an empty orthogonally adjacent tile in an intact arrow direction; spend 1 AP and one movement step. Movement caps reset each owner turn.
-- [ ] Rotate 90° in either direction for 1 AP, without consuming movement allowance or healing arrows; 180° takes two steps.
-- [ ] Only one provisional activation at a time; block switching, summoning, dismissal and End Turn until fully undone or committed.
-- [ ] Undo restores exact prior position, orientation, AP and movement allowance; full undo permits switching. No undo after commitment.
-- [ ] Attack, Capture and zero-AP Wait commit and exhaust; exhausted units cannot voluntarily act again, but can counterattack. Explicit future refresh effects can independently change exhaustion and movement.
-- [ ] Dismiss only own non-exhausted creatures during own turn for 0 AP; release capacity, retain owned territory, no AP refund.
-- [ ] Attack costs 1 AP; defender counters only if alive and pointing back, at most once.
-- [ ] Non-lethal armor damage does not break arrows; crossing zero breaks exactly one arrow and resets armor, with excess damage discarded.
-- [ ] Apply matchup damage (1/2/4), Controller choice (including off-turn counterattacks and forced single-arrow selection), Berserker seeded random selection, and Tactician fixed selection.
-- [ ] Berserker preview and blinking reveal do not modify gameplay RNG or the selected outcome.
-- [ ] Kill units when their last arrow breaks; free capacity.
-- [ ] Capture spends 1 AP and flips all eligible arrow-directed adjacent tiles; enemy-occupied tiles are skipped, friendly-occupied targets allowed, and the tile under the creature is not automatically captured.
-- [ ] Ownership persists when creatures move, rotate, die, are dismissed or lose arrows. No adjacency-to-owned-territory requirement, passive capture or territory-generated AP.
-- [ ] Check total elimination after each complete committed action, including counterattacks; no premature checks on reversible movement or intermediate combat.
-- [ ] Award only the ending player points for their currently owned tiles; verify that recapture does not remove previously earned points and no duplicate points are awarded at the round boundary.
-- [ ] First player crossing the threshold does not prematurely end the match; second player scores normally, then higher qualifying total wins or equal totals draw. Verify threshold overshoot, round cap with scores below threshold, and immediate elimination precedence.
-- [ ] AI, HUD, scoring events and logs reflect individual turn scoring; benchmark comparisons use the same rules version and report turn-order balance.
-- [ ] Contextual UI only offers relevant legal actions; human and AI commands are validated by the same rules engine.
-- [ ] Same initial configuration, seed and recorded commands reproduce the same gameplay results under the same rules/data version.
-
-## 18. Unity Spark prototype implementation
-
-The December 2026 Spark design review approved the following architecture in principle. These are implementation guidelines for the prototype, not extra gameplay mechanics.
-
-- A single authoritative **MatchRules** engine owns legal-action validation and resolution. Human, hot-seat and computer-controlled players submit the same commands.
-- Keep logical match state (board, ownership, creature IDs, body-relative arrows, orientation, armor, capacity, AP, movement allowance, exhaustion, current player, round, score and pending combat/activation) independent of 3D objects and UI.
-- Keep creature definitions and match settings data-driven. Separate presentation, input, AI evaluation and gameplay rules. Represent provisional activation/undo and pending Controller decisions explicitly.
-- Use seeded gameplay randomness, a new randomly generated seed per match, and a manual seed override for testing. Log initial configuration, seed, rules/data version, committed commands and required choices, and gameplay events for debugging and replay. Preserve deterministic ordering; cosmetic randomness is separate. Replay can be reconstructed from the initial state and command history with the same rules version; a full replay UI is deferred.
-- Provide automated rules tests, deterministic scenarios and manual hot-seat playtests. Verify platform scripting capabilities through small practical probes; do not assume traditional Unity C# APIs are available in Spark.
-- Keep visuals minimal until the complete gameplay loop is tested. No expensive custom art or unnecessary animation in the rules-first prototype.
-
-### Phased development
-
-Phase 0 (starter template removal, fixed camera, placeholder 7×7 board and scripting probes) was reported complete by Spark. The following is a high-level implementation order, not a claim that subsequent phases have been completed:
-
-1. Rules core: board, match configuration, deterministic state/commands, capacity/AP and initial rules tests.
-2. Creature definitions, summoning/dismissal, orientation, movement, rotation, provisional activation, undo and Wait.
-3. Combat, armor, arrow selection, counterattacks and pending Controller input.
-4. Capture, scoring, elimination, complete hot-seat matches and regression tests.
-5. One AI opponent using the same legal commands; test balance and game length.
-6. Presentation, creature models, effects, interface polish and later explicitly approved spells or other content.
-
-Each phase should preserve previously tested behavior and report assumptions or unresolved rules before implementing them. The original Unity 6 technical plan remains a reference for traditional Unity development, not a requirement to use unsupported APIs in Spark.
-
-
----
-
-### Source-of-truth note
-
-**This README reflects the newest agreed design.** Never silently substitute previously discussed passive influence, enemy-monster conversion, automatic arrow recovery, unrestricted spawning on neutral tiles, or territory-generated AP. The December 8, 2026 Spark questionnaire decisions supersede conflicting v0.1 rules, notably unrestricted interleaving of creature actions and the absence of a total elimination condition. The later December 8 v0.3 decision replaces v0.2 simultaneous round-end scoring with individual turn-end scoring and round-end victory evaluation. When an item is marked *open*, log a design decision before building it as a permanent rule.
+Acceptance: compare audit before coding; verify both sides and both modes, exact starts, AP/capacity, alternating actions/pass/reset, capture cost, exhaustion, simultaneous lethal returns, body-relative selection, all seven native roster entries/abilities, Jötunn simultaneous death, Fimbulwinter onset and erosion, every Shaman passive/signature including stunned/exhausted and armor edges, Quick/fizzle follow-up and Loki mirrors/non-Trickster isolation. Preserve tests/undo where legal. Run real-price hot-seat and AI matches. Do not infer implementation from design docs or simulation checks. See [balancing](docs/BALANCING.md) for evidence and limitations.
 
 **Every arrow matters. Every tile matters.**
